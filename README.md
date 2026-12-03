@@ -32,6 +32,10 @@
 | [Nasser Soft](https://github.com/nasar721/nasar-soft) | تطبيق ويب عربي لإدارة العمليات والفواتير والمخزون. |
 | [Ramadan Companion](https://github.com/nasar721/Ramadan-facilities-) | تطبيق ويب ثنائي اللغة يضم أدوات ومحتوى لشهر رمضان. |
 | [AI Assistant Starter](https://github.com/nasar721/nasar721-ai) | مشروع تأسيسي لمساعد محادثة يدعم تكامل الأدوات والبحث والملفات. |
+| [Nasser Social AI](https://github.com/nasar721/nasser-social-ai) | أدوات ومشاريع لصناعة المحتوى وإدارة الحضور الرقمي بالذكاء الاصطناعي. |
+| [Nasser X5 Network Intelligence](https://github.com/nasar721/nasser-x5-network-intelligence) | مشروع أدوات وتشخيص وتحليل اتصال الشبكات وDNS. |
+| [Nasser Dhwrh AI](https://github.com/nasar721/nasar-dhwrh-ai) | مشروع مساعد ذكاء اصطناعي وتطوير تطبيقات. |
+| [OfflineLLM](https://github.com/nasar721/OfflineLLM) | تجارب تشغيل نماذج الذكاء الاصطناعي محلياً. |
 | [Moltbot](https://github.com/nasar721/moltbot) | مستودع لمشروع مساعد ذكي شخصي مفتوح المصدر. |
 | [Nano Banana Pro Prompts](https://github.com/nasar721/awesome-nano-banana-pro-prompts) | مجموعة منظمة من البرومبتات والأفكار الإبداعية لتوليد الصور. |
 
