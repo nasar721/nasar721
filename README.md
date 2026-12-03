@@ -29,8 +29,8 @@
 - **GitHub:** [@nasar721](https://github.com/nasar721) — المشاريع والكود.
 - **Tumblr:** [@nasar721](https://www.tumblr.com/nasar721) — المنشورات والأفكار والمحتوى.
 - **Facebook:** [الملف الشخصي](https://www.facebook.com/profile.php?id=100015865481919) — التواصل والمحتوى الاجتماعي.
-
-> LinkedIn وX: ستُضاف الروابط المباشرة بعد تحديد رابطَي الملفين الصحيحين.
+- **LinkedIn:** [Naser Mansor](https://www.linkedin.com/in/nasar-mansor-914263193/) — الملف المهني والتواصل.
+- **X:** سيُضاف الرابط بعد تزويدي بمعرّف الحساب أو رابطه المباشر.
 
 ---
 
