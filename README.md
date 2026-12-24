@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Nasser — Software, Android and AI" width="100%" />
+<img src="assets/profile-banner.svg" alt="Nasser — Digital Content, Software, Android and AI" width="100%" />
 
 # ناصر منصور ثابت أحمد ضوره | Nasser
 
-### Software · Android · AI · Automation
+### المحتوى الرقمي · الويب وAndroid · الذكاء الاصطناعي
 
 أحوّل الأفكار إلى مشاريع رقمية عملية، وأتعلم بالتجربة والتطوير المستمر.
 
@@ -18,9 +18,9 @@
 
 ## 👨‍💻 About Me | نبذة عني
 
-- 📱 مهتم بتطوير تطبيقات Android وتجارب الويب.
-- 🤖 أستكشف تطبيقات الذكاء الاصطناعي والمساعدات الذكية.
-- 🧾 أعمل على أفكار لأنظمة الإدارة والمحاسبة والمخزون.
+- ✍️ أعمل في صناعة المحتوى العربي وإدارة الحضور الرقمي.
+- 🌐 أطور تجارب ويب وتطبيقات Android.
+- 🤖 أستكشف تطبيقات الذكاء الاصطناعي وأنظمة الإدارة.
 - ⚙️ أهتم بالأتمتة وتحسين سير العمل.
 - 🌱 أتعلم باستمرار من خلال بناء مشاريع عملية.
 
@@ -39,23 +39,17 @@
 
 | المشروع | الوصف |
 | --- | --- |
-| [NasserApp](https://github.com/nasar721/NasserApp) | تطبيق Android خاص قيد التطوير، مع إعداد بناء APK تلقائي عبر GitHub Actions. |
+| [Nasser Social AI](https://github.com/nasar721/nasser-social-ai) | منصة عربية قيد التطوير لإدارة وتحليل المحتوى الرقمي. |
 | [Nasser Soft](https://github.com/nasar721/nasar-soft) | تطبيق ويب عربي لإدارة العمليات والفواتير والمخزون. |
 | [Ramadan Companion](https://github.com/nasar721/Ramadan-facilities-) | تطبيق ويب ثنائي اللغة يضم أدوات ومحتوى لشهر رمضان. |
-| [AI Assistant Starter](https://github.com/nasar721/nasar721-ai) | مشروع تأسيسي لمساعد محادثة يدعم تكامل الأدوات والبحث والملفات. |
-| [Nasser Social AI](https://github.com/nasar721/nasser-social-ai) | أدوات ومشاريع لصناعة المحتوى وإدارة الحضور الرقمي بالذكاء الاصطناعي. |
-| [Nasser X5 Network Intelligence](https://github.com/nasar721/nasser-x5-network-intelligence) | مشروع أدوات وتشخيص وتحليل اتصال الشبكات وDNS. |
-| [Nasser Dhwrh AI](https://github.com/nasar721/nasar-dhwrh-ai) | مشروع مساعد ذكاء اصطناعي وتطوير تطبيقات. |
-| [OfflineLLM](https://github.com/nasar721/OfflineLLM) | تجارب تشغيل نماذج الذكاء الاصطناعي محلياً. |
-| [Moltbot](https://github.com/nasar721/moltbot) | مستودع لمشروع مساعد ذكي شخصي مفتوح المصدر. |
-| [Nano Banana Pro Prompts](https://github.com/nasar721/awesome-nano-banana-pro-prompts) | مجموعة منظمة من البرومبتات والأفكار الإبداعية لتوليد الصور. |
 
 ## 🧭 Current Focus | ما أعمل عليه
 
 | المجال | التركيز |
 | --- | --- |
-| Android | بنية التطبيقات والواجهات وعمليات البناء |
+| Content & Social Media | صناعة المحتوى العربي وإدارة الحضور الرقمي |
 | Web Development | تطبيقات الويب وتجربة المستخدم |
+| Android | بنية التطبيقات والواجهات وعمليات البناء |
 | Artificial Intelligence | دمج خدمات الذكاء الاصطناعي وبناء المساعدات |
 | Automation | أتمتة المهام وسير العمل |
 | GitHub Actions | بناء المشاريع واختبارها آلياً |
